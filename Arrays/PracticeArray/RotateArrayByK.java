@@ -23,5 +23,5 @@ public class RotateArrayByK {
 
 /*
 [3, 4, 5, 6, 7, 1, 2]
-all numbers okportyioilopoplopjkjpo-i[[p]pjhyy
+all numbers okportyioilopoplopjkjpo-i[[p]pjhyyop
 */
