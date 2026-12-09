@@ -40,5 +40,5 @@ Enter the size of Arrrays:
 5
 Enter the array elementdee: 
 1 3 2 4 6
-the count : 3.kkl
+the count : 3.kklhjb
 */
